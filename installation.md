@@ -15,12 +15,12 @@ Before installing the mod, ensure you have the following ready:
 
 Depending on your setup, select one of the supported mod loaders below: 
 
-### Option A: Fabric (Recommended)
+### Option A: Fabric
 
 1. Download and run the **[[Fabric Installer](https://fabricmc.net/use/installer/)]**.
 2. Select your Minecraft version and click **Install**.
 3. Download the **[[Fabric API](https://www.modrinth.com/mod/fabric-api)]** (required for most Fabric mods) and place it into your .minecraft/mods folder.
-4. Download our mod from Modrinth/CurseForge and drop the .jar file into the same mods folder.
+4. Download our mod from Modrinth and drop the .jar file into the same mods folder.
 
 ### Option B: NeoForge
 

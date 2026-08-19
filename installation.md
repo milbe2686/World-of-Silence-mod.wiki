@@ -34,7 +34,7 @@ Depending on your setup, select one of the supported mod loaders below:
 Our mod is fully compatible with multiplayer servers! 
 
 1. Set up a vanilla Fabric or NeoForge server environment.
-2. **[[Download](https://modrinth.com/mod/world-of-silence/download)]** our mod .jar.
+2. **[[Download](https://modrinth.com/mod/world-of-silence)]** our mod .jar.
 3. Drop the file into the server's root mods/ directory.
 4. Restart the server.
 

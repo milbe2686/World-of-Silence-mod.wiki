@@ -4,7 +4,7 @@ This page lists known compatibilities, built-in integrations, and known conflict
 
 ### ✅ Fully Supported & Integrated
 
-The most mods shout work flawlessly alongside our mod eg.: 
+The most mods shout work flawlessly with our mod, but some work save : 
 
 * **[JEI]** – All custom crafting recipes and items are fully visible and searchable in these item managers.
 * **[Cloth Config API]** – Used to fully customize mod behavior directly through an in-game config menu.

@@ -1,0 +1,26 @@
+### Items & Blocks Overview
+
+Welcome to the central item catalog! Here is a complete list of all items, blocks, and tools added by this mod. Click on any item name to view its dedicated wiki page with crafting recipes and advanced mechanics. 
+
+### 🛠️ Tools & Weapons
+
+Utility items designed to help you interact with the world and automate tasks. 
+
+* **[[Silence Tool Set](https://github.com/milbe2686/World-of-Silence-mod/wiki)]** – New Sword, Axe, Pickaxe, Shovel, and Hoe.
+* **[[Warden Staff](https://github.com/milbe2686/World-of-Sielence-mod/wiki)]** – A Staff thats create a Sonic Boom.
+
+### 🧱 Blocks & Machines
+
+Functional blocks that can be placed in the world for automation, storage, or decoration. 
+
+* **[[Silence Respawn Anchor](https://github.com/milbe2686/World-of-Silence-mod/wiki)]** – A Respawn Ancher that Works in the new Dimension.
+
+### 💎 Materials & Resources
+
+Crafting components, ingots, and items dropped by mobs or found while mining. 
+
+* **[[Silence Material](https://github.com/milbe2686/World-of-Silence-mod/wiki)]** – This material can be used to Upgrade Netherite.
+
+### 🔍 Tip for In-Game Information
+
+While this wiki provides deep-dive guides, we highly recommend installing **JEI (Just Enough Items)** alongside our mod. These mods allow you to look up every single crafting recipe instantly while playing!

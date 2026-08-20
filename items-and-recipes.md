@@ -7,19 +7,19 @@ Welcome to the central item catalog! Here is a complete list of all items, block
 Utility items designed to help you interact with the world and automate tasks. 
 
 * **[[Silence Tool Set](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence—tool-set)]** – New Sword, Axe, Pickaxe, Shovel, and Hoe.
-* **[[Warden Staff](https://github.com/milbe2686/World-of-Sielence-mod/wiki)]** – A Staff thats create a Sonic Boom.
+* **[[Warden Staff](https://github.com/milbe2686/World-of-Sielence-mod/wiki/warden-staff)]** – A Staff thats create a Sonic Boom.
 
 ### 🧱 Blocks
 
 Functional blocks that can be placed in the world for automation, storage, or decoration. 
 
-* **[[Silence Respawn Anchor](https://github.com/milbe2686/World-of-Silence-mod/wiki)]** – A Respawn Ancher that Works in the new Dimension.
+* **[[Silence Respawn Anchor](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence-respawn-anchor)]** – A Respawn Ancher that Works in the new Dimension.
 
 ### 💎 Materials & Resources
 
 Crafting components, ingots, and items dropped by mobs or found while mining. 
 
-* **[[Silence Material](https://github.com/milbe2686/World-of-Silence-mod/wiki)]** – This material can be used to Upgrade Netherite.
+* **[[Silence Material](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence-material)]** – This material can be used to Upgrade Netherite.
 
 ### 🔍 Tip for In-Game Information
 

@@ -6,7 +6,7 @@
 
 ### 🎮 Features
 
-* **[[Compatibility](https://github.com/milbe2686/World-of-Silence-mod/wiki/compatibility)]**
+* **[[Items and Recipes](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)]**
 
 ### 🛠️ Support
 

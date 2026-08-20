@@ -11,4 +11,5 @@
 ### 🛠️ Support
 
 * **[[Reporting Bugs](https://github.com/milbe2686/World-of-Silence-mod/wiki/bug-reporting)]**
+* **[[Compatibility](https://github.com/milbe2686/World-of-Silence-mod/wiki/compatibility)]**
 * **[[Discussions](https://github.com/milbe2686/World-of-Silence-mod/discussions)]**

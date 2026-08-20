@@ -6,7 +6,7 @@ Quick answers to the most common questions about the mod. If your question isn't
 <summary><b>❓ Nothing here</b></summary>
 <p>
 
-You can ask questions here
+You can ask questions **[[here](https://github.com/milbe2686/World-of-Silence-mod/discussions)]**
 
 </p>
 </details>

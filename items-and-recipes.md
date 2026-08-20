@@ -23,9 +23,9 @@ Crafting components, ingots, and items dropped by mobs or found while mining.
 
 ### Special Items
 
-Items that have Special abilities
+Items that have special abilities
 
-* **[[Sculk Flint and Steel](https://github.com/milbe2686/World-of-Silence-mod/wiki/)]** - A item that can ignite the Ancient City Portal.
+* **[[Sculk Flint and Steel](https://github.com/milbe2686/World-of-Silence-mod/wiki/sculk-flint-and-steel)]** - A item that can ignite the Ancient City Portal.
 
 ### 🔍 Tip for In-Game Information
 

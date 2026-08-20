@@ -21,11 +21,6 @@ Crafting components, ingots, and items dropped by mobs or found while mining.
 
 * **[[Silence Material](https://github.com/milbe2686/World-of-Silence-mod/wiki)]** – This material can be used to Upgrade Netherite.
 
-### Biomes
-Overview over all new Biomes foumd in the new Dimension.
-
-* **[[Sculk Wastes](https://github.com/milbe2686/World-of-Silence-mod/wiki)]** - A new Sculk Surface Biome
-
 ### 🔍 Tip for In-Game Information
 
 While this wiki provides deep-dive guides, we highly recommend installing **JEI (Just Enough Items)** alongside our mod. These mods allow you to look up every single crafting recipe instantly while playing!

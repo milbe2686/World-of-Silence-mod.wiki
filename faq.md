@@ -2,6 +2,16 @@
 
 Quick answers to the most common questions about the mod. If your question isn't answered here, feel free to ask in our community space or open an issue. 
 
+<details>
+<summary><b>❓ Nothing here</b></summary>
+<p>
+
+You can ask questions here
+
+</p>
+</details>
+
+
 ### 💡 Still need help?
 
 If you couldn't find an answer to your problem: 

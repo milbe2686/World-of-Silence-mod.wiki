@@ -21,6 +21,12 @@ Crafting components, ingots, and items dropped by mobs or found while mining.
 
 * **[[Silence Material](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence-material)]** – This material can be used to Upgrade Netherite.
 
+### Special Items
+
+Items that have Special abilities
+
+* **[[Sculk Flint and Steel](https://github.com/milbe2686/World-of-Silence-mod/wiki/)]** - A item that can ignite the Ancient City Portal.
+
 ### 🔍 Tip for In-Game Information
 
 While this wiki provides deep-dive guides, we highly recommend installing **JEI (Just Enough Items)** alongside our mod. These mods allow you to look up every single crafting recipe instantly while playing!

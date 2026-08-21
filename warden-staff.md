@@ -1,8 +1,8 @@
-[[📦 Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)] / **Copper Wrench** 
+[[📦 Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)] / **Warden Staff** 
 
-### 🔧 Copper Wrench
+### 🔧 Warden Staff
 
-The **Copper Wrench** is an essential tool designed to rotate blocks and safely dismantle machinery without losing internal data.
+The **Warden Staff** is a Tool which can create a Sonic Boom.
 
 ### 🔍 Where to Find
 
@@ -14,18 +14,16 @@ The **Copper Wrench** is an essential tool designed to rotate blocks and safely 
 
 ### ⚔️ Mob Drops
 
-* **Warden** ➔ **100% chance** (Drops exactly 1)
-* **Enderman** ➔ **0.5% chance** (Only inside the End biome)
+* **Mega Warden** ➔ **100% chance** (Drops exactly 1)
 
 ### 💡 Mechanics
 
-* **Rotate:** Right-click a compatible block to rotate it.
-* **Dismantle:** Shift + Right-click drops the machine with all its stored items inside.
-* **Durability:** Has 250 uses. Can be repaired with Copper Ingots.
+* **Sonic Boom:** Right-click to create a Sonic Boom
+* **Cooldown:** It has 5 sec. Cooldown.
 
 ### ⚙️ Technical Info
 
-* **Item ID:** yourmodid:copper_wrench
-* **Max Stack Size:** 1
+* **Item ID:** world_of_silence:warden_staff
+Max Stack Size:** 1
 
 [[⬅️ Back to Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)]

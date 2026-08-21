@@ -12,7 +12,7 @@ Thank you for visiting! This wiki is the central hub for all information regardi
 ### 🎮 Gameplay & Features
 
 * **[[Items & Recipes](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)]** – An overview of all new items and how to craft them.
-* **[[Structures & Biomes](https://github.com/milbe2686/World-of-Silence-mod/wiki/biomes-and-structures)]** – Detailed breakdowns of new Structures and Biomes.
+* **[[Structures & Biomes](https://github.com/milbe2686/World-of-Silence-mod/wiki/structures-and-biomes)]** – Detailed breakdowns of new Structures and Biomes.
 
 ### 🛠️ Support & Troubleshooting
 

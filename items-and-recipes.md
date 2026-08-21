@@ -8,7 +8,7 @@ Utility items designed to help you interact with the world and automate tasks.
 
 * **[[Silence Tool Set](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence—tool-set)]** – New Sword, Axe, Pickaxe, Shovel, and Hoe.
 
-* **[[Warden Staff](https://github.com/milbe2686/World-of-Sielence-mod/wiki/warden-staff)]** – A Staff thats create a Sonic Boom.
+* **[[Warden Staff](https://github.com/milbe2686/World-of-Silence-mod/wiki/warden-staff)]** – A Staff thats create a Sonic Boom.
 
 ### 🧱 Blocks
 

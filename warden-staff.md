@@ -1,4 +1,4 @@
-[[📦 Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items)] / **Copper Wrench** 
+[[📦 Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)] / **Copper Wrench** 
 
 ### 🔧 Copper Wrench
 
@@ -28,4 +28,4 @@ The **Copper Wrench** is an essential tool designed to rotate blocks and safely 
 * **Item ID:** yourmodid:copper_wrench
 * **Max Stack Size:** 1
 
-[[⬅️ Back to Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items)]
+[[⬅️ Back to Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)]

@@ -7,6 +7,7 @@ Welcome to the central item catalog! Here is a complete list of all items, block
 Utility items designed to help you interact with the world and automate tasks. 
 
 * **[[Silence Tool Set](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence—tool-set)]** – New Sword, Axe, Pickaxe, Shovel, and Hoe.
+
 * **[[Warden Staff](https://github.com/milbe2686/World-of-Sielence-mod/wiki/warden-staff)]** – A Staff thats create a Sonic Boom.
 
 ### 🧱 Blocks
@@ -19,11 +20,17 @@ Functional blocks that can be placed in the world for automation, storage, or de
 
 * **[[Echo Wood Set](https://github.com/milbe2686/World-of-Silence-mod/wiki/echo-wood-set)]** – A complete new Wood Set inclusive a Crafting Table.
 
+* **[[Sculk Stone Set](https://github.com/milbe2686/World-of-Silence-mod/wiki/sculk-stone-set)]** - A new Stone Set.
+
+* **[[Gloom Sculk](https://github.com/milbe2686/World-of-Silence-mod/wiki/gloom-sculk)]** - A new Sculk.
+
 ### 💎 Materials & Resources
 
 Crafting components, ingots, and items dropped by mobs or found while mining. 
 
 * **[[Silence Material](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence-material)]** – This material can be used Upgrade Netherite.
+
+* **[[Sculk Ores](https://github.com/milbe2686/World-of-Silence-mod/wiki/sculk-ores)]** - Overworld Ores in a new Sculk design.
 
 ### ✨ Special Items
 
@@ -34,6 +41,8 @@ Items that have special abilities
 * **[[Orbs](https://github.com/milbe2686/World-of-Silence-mod/wiki/orbs)]** - Orbs with different abilities.
 
 * **[[Crystals](https://github.com/milbe2686/World-of-Silence-mod/wiki/crystals)]** - Crystals with different abilities.
+
+* **[[Sculk Totem](https://github.com/milbe2686/World-of-Silence-mod/wiki/sculk-totem)]** - A new Totem.
 
 ### 🔍 Tip for In-Game Information
 

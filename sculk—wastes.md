@@ -1,4 +1,4 @@
-[[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)](Home) / [[🌍 Biomes Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/biomes)](biomes) / **Mystic Woods** 
+[[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] / [[🏛️ Structures & 🌍 Biomes ](https://github.com/milbe2686/World-of-Silence-mod/wiki/structures-and-biomes)] / **Sculk Wastes** 
 
 ### 🌲 Mystic Woods
 
@@ -25,4 +25,4 @@ Watch out for these entities when exploring the woods:
 * **Luminous Butterfly** (Passive) ➔ Flies around trees at night. Drops *Glow Dust* when caught.
 * **Shadow Stalker** (Hostile) ➔ Only spawns during heavy midnight fog. Blinds the player for 3 seconds on attack.
 
-[[⬅️ Back to Biomes Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/biomes)](biomes)
+[[⬅️ Back to Structures & Biomes Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/structures-and-biomes)]

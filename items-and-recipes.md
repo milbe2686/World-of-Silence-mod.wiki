@@ -37,4 +37,4 @@ Items that have special abilities
 
 ### 🔍 Tip for In-Game Information
 
-While this wiki provides deep-dive guides, we highly recommend installing **JEI (Just Enough Items)** alongside our mod. These mods allow you to look up every single crafting recipe instantly while playing!
+While this wiki provides deep-dive guides, we highly recommend installing **JEI (Just Enough Items)** alongside our mod. These mod allow you to look up every single crafting recipe instantly while playing!

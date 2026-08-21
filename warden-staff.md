@@ -2,7 +2,20 @@
 
 ### 🔧 Copper Wrench
 
-The **Copper Wrench** is an essential tool designed to rotate blocks and safely dismantle machinery without losing internal data. 
+The **Copper Wrench** is an essential tool designed to rotate blocks and safely dismantle machinery without losing internal data.
+
+### 🔍 Where to Find
+
+### 🏛️ Loot Chests
+
+* **Ancient City** ➔ **35% chance** (1 core)
+* **Dungeon** ➔ **15% chance** (1-2 cores)
+* **End City** ➔ **8% chance** (2-4 cores)
+
+### ⚔️ Mob Drops
+
+* **Warden** ➔ **100% chance** (Drops exactly 1)
+* **Enderman** ➔ **0.5% chance** (Only inside the End biome)
 
 ### 💡 Mechanics
 

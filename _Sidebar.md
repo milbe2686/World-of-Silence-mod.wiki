@@ -7,6 +7,7 @@
 ### 🎮 Features
 
 * **[[Items and Recipes](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)]**
+* **[[Structures and Biomes](https://github.com/milbe2686/World-of-Silence-mod/wiki/structures-and-biomes)]**
 
 ### 🛠️ Support
 

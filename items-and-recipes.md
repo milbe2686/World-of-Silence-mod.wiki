@@ -15,17 +15,25 @@ Functional blocks that can be placed in the world for automation, storage, or de
 
 * **[[Silence Respawn Anchor](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence-respawn-anchor)]** – A Respawn Ancher that Works in the new Dimension.
 
+* **[[Silence Wood Set](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence-wood-set)]** – A complete new Wood Set inclusive a Crafting Table.
+
+* **[[Echo Wood Set](https://github.com/milbe2686/World-of-Silence-mod/wiki/echo-wood-set)]** – A complete new Wood Set inclusive a Crafting Table.
+
 ### 💎 Materials & Resources
 
 Crafting components, ingots, and items dropped by mobs or found while mining. 
 
-* **[[Silence Material](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence-material)]** – This material can be used to Upgrade Netherite.
+* **[[Silence Material](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence-material)]** – This material can be used Upgrade Netherite.
 
-### Special Items
+### ✨ Special Items
 
 Items that have special abilities
 
 * **[[Sculk Flint and Steel](https://github.com/milbe2686/World-of-Silence-mod/wiki/sculk-flint-and-steel)]** - A item that can ignite the Ancient City Portal.
+
+* **[[Orbs](https://github.com/milbe2686/World-of-Silence-mod/wiki/orbs)]** - Orbs with different abilities.
+
+* **[[Crystals](https://github.com/milbe2686/World-of-Silence-mod/wiki/crystals)]** - Crystals with different abilities.
 
 ### 🔍 Tip for In-Game Information
 

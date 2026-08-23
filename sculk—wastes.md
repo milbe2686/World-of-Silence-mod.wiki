@@ -1,28 +1,26 @@
 [[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] / [[🏛️ Structures & 🌍 Biomes ](https://github.com/milbe2686/World-of-Silence-mod/wiki/structures-and-biomes)] / **Sculk Wastes** 
 
-### 🌲 Mystic Woods
+### 🌍 Sculk Wastes
 
-The **Mystic Woods** is a vibrant, magical forest biome characterized by its towering purple trees, glowing flora, and dense fog. It is a peaceful but dangerous place to explore. 
+The **Sculk Wastes** Biome is a new surface Biome. It has new plants and its surface block is Sculk Stone.
 
-### 🧭 Generation Info
-
-* **Temperature:** Cool / Humid
-* **Rarity:** Uncommon (Similar to Dark Forest biomes)
-* **Coordinates Tip:** Look for this biome adjacent to standard plains or swamp biomes.
+### 🧭 Generation
+* **Rarity:** Common (Similar to other Biomes in the new Dimension)
 
 ### 📦 Unique Resources
 
 You should visit this biome if you are looking for these exclusive materials: 
 
-* **Mystic Logs & Planks** ➔ A beautiful purple wood type used for decoration and custom doors.
-* **Glowshrooms** ➔ Small mushrooms found on the forest floor that emit a light level of 12. Used for brewing glowing potions.
-* **Amethyst Crystals** ➔ Small geode structures occasionally surface on the sides of hills.
+* **Sculk Plant** ➔ A new unique blue plant. 
+* **Sculk Sensor** ➔ This is the ownly Biome, where the Sculk Sensor generates.
 
 ### 👾 Custom Mobs
 
 Watch out for these entities when exploring the woods: 
 
-* **Luminous Butterfly** (Passive) ➔ Flies around trees at night. Drops *Glow Dust* when caught.
-* **Shadow Stalker** (Hostile) ➔ Only spawns during heavy midnight fog. Blinds the player for 3 seconds on attack.
+* **Sculk Phantom** (Hostile) ➔ Flies around there.
+* **Echo Zombie** (Hostile) ➔ Give the player Darkness for 10 seconds on attack.
+* **Echo Creeper** (Hostile) ➔ A new Creeper. Works like a normal one, but you can Not See if he explode.
+* **Echo Skeleton** (Hostile) ➔ A new Skeleton, that shoot Darkness arrow.
 
 [[⬅️ Back to Structures & Biomes Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/structures-and-biomes)]

@@ -1,3 +1,5 @@
+[[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] / **Structures & Biomes**
+
 ### Structures & Biomes Overview
 
 Welcome to the central Structure and Biome catalog! Here is a complete list of all Biomes and Structures added by this mod. Click on any name to view its dedicated wiki page with more information. 

@@ -1,3 +1,5 @@
+[[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] / **Installation Guide**
+
 ### Installation Guide
 
 Follow these steps to safely install the mod on your Minecraft client or server. 

@@ -20,7 +20,7 @@ Watch out for these entities when exploring the biome:
 
 * **Sculk Phantom** (Hostile) ➔ Flies around there.
 * **Echo Zombie** (Hostile) ➔ Give the player Darkness for 10 seconds on attack.
-* **Echo Creeper** (Hostile) ➔ A new Creeper. Works like a normal one, but you can Not See if he explode.
+* **Echo Creeper** (Hostile) ➔ A new Creeper. Works like a normal one, but you can Not See if the Creeper explode.
 * **Echo Skeleton** (Hostile) ➔ A new Skeleton, that shoot Darkness arrow.
 * **Baby Warden** (Hostile) ➔ A smaller and weaker Warden.
 

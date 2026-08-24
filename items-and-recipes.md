@@ -1,3 +1,5 @@
+[[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] / **Items & Blocks Overview**
+
 ### Items & Blocks Overview
 
 Welcome to the central item catalog! Here is a complete list of all items, blocks, and tools added by this mod. Click on any item name to view its dedicated wiki page with crafting recipes and advanced mechanics. 

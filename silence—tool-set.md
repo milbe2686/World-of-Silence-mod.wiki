@@ -13,6 +13,8 @@ The **Silence Tool Set** is a new Tool Set which can be created by upgrading Net
 
 * **Silence Helmet:** Removes Darkness Effect
 
+### Durability, Damage and Mining Efficiency
+
 ### ⚙️ Technical Info
 
 * **Item ID:** world_of_silence:silence_helmet

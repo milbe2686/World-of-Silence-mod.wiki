@@ -1,4 +1,4 @@
-[[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] / **Items & Blocks Overview**
+[[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] / **Items Overview**
 
 ### Items & Blocks Overview
 

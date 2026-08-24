@@ -1,4 +1,4 @@
-[[📦 Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)] / **Warden Staff** 
+[[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] /[[📦 Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)] / **Warden Staff** 
 
 ### 🔧 Warden Staff
 

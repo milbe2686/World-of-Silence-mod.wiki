@@ -20,7 +20,7 @@ Depending on your setup, select one of the supported mod loaders below:
 1. Download and run the **[[Fabric Installer](https://fabricmc.net/use/installer/)]**.
 2. Select your Minecraft version and click **Install**.
 3. Download the **[[Fabric API](https://www.modrinth.com/mod/fabric-api)]** (required for most Fabric mods) and place it into your .minecraft/mods folder.
-4. Download the **[[World of Silence](https://modrinth.com/mod/world-of-silence)**] mod from Modrinth and drop the .jar file into the same mods folder.
+4. Download the World of Silence mod from [**[Modrinth] (https://modrinth.com/mod/world-of-silence)**] or curseforge and drop the .jar file into the same mods folder.
 
 ### Option B: NeoForge
 

@@ -1,6 +1,6 @@
 [[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] /[[📦 Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)] / **Warden Staff** 
 
-### 🔧 Warden Staff
+### Warden Staff
 
 The **Warden Staff** is a Tool which can create a Sonic Boom.
 

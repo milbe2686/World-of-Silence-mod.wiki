@@ -24,6 +24,6 @@ The **Warden Staff** is a Tool which can create a Sonic Boom.
 ### ⚙️ Technical Info
 
 * **Item ID:** world_of_silence:warden_staff
-Max Stack Size:** 1
+* **Max Stack Size:** 1
 
 [[⬅️ Back to Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)]

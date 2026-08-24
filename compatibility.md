@@ -1,3 +1,5 @@
+[[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] / **Compatibility**
+
 ### Mod Compatibility
 
 This page lists known compatibilities, built-in integrations, and known conflicts with other Minecraft mods. 

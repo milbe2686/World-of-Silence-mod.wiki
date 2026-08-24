@@ -16,7 +16,7 @@ You should visit this biome if you are looking for these exclusive materials:
 
 ### 👾 Custom Mobs
 
-Watch out for these entities when exploring the woods: 
+Watch out for these entities when exploring the biome: 
 
 * **Sculk Phantom** (Hostile) ➔ Flies around there.
 * **Echo Zombie** (Hostile) ➔ Give the player Darkness for 10 seconds on attack.

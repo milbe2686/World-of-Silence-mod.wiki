@@ -1,3 +1,5 @@
+[[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] / **bug reporting**
+
 ### How to Report a Bug
 
 We want to fix bugs as quickly as possible! To help us do that, please follow this guide before submitting a report. 

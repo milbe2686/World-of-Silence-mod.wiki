@@ -1,3 +1,5 @@
+[[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] / **FAQ**
+
 ### Frequently Asked Questions (FAQ)
 
 Quick answers to the most common questions about the mod. If your question isn't answered here, feel free to ask in our community space or open an issue. 

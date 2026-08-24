@@ -12,8 +12,9 @@ The **Silence Castle Big** Structure is a new surface Structure. It has many Roo
 
 You should visit this Structure if you are looking for these Items: 
 
-* **Sculk Plant** ➔ A new unique blue plant. 
-* **Sculk Sensor** ➔ This is the ownly Biome, where the Sculk Sensor generates.
+* **Common Chest** ➔
+* **Tressure Chest** ➔
+* **Mega Warden Drop** ➔
 
 ### 👾 Custom Mobs
 

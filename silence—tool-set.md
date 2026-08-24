@@ -11,13 +11,15 @@ The **Silence Tool Set** is a new Tool Set which can be created by upgrading Net
 
 ### 💡 Mechanics
 
-* **Silence Helmet:** Removes Darkness Effect
+* **Silence Sword:** Removes Darkness Effect
 
-### Durability, Damage and Mining Efficiency
+### ℹ️ Durability, Damage and Mining Efficiency
+
+* **Silence Sword:** Durability: 1200, Damage: 10, Mining Efficiency: 15
 
 ### ⚙️ Technical Info
 
-* **Item ID:** world_of_silence:silence_helmet
+* **Item ID:** world_of_silence:silence_sword
 * **Max Stack Size:** 1
 
 [[⬅️ Back to Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)]

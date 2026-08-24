@@ -27,14 +27,14 @@ Depending on your setup, select one of the supported mod loaders below:
 1. Download the installer for your specific Minecraft version from the official **[[NeoForge Website](https://neoforged.net/)]**.
 2. Run the installer and choose **Install Client**.
 3. Download **Curios API** from **[[Modrinth](https://modrinth.com/mod/curios)]** or **[[Curseforge](https://www.curseforge.com/minecraft/mc-mods/curios)]** and place the file into your .minecraft/mods folder.
-4. Download the **World of Silence** mod from **[[Modrinth](https://modrinth.com/mod/world-of-silence)]** and drop the file into the same mods folder.
+4. Download the **World of Silence** mod from **[[Modrinth](https://modrinth.com/mod/world-of-silence)]** or **[[Curseforge](https://www.curseforge.com/minecraft/mc-mods/world-of-silence)]** and drop the file into the same mods folder.
 
 ### 🖥️ Server Installation
 
 Our mod is fully compatible with multiplayer servers! 
 
 1. Set up a vanilla Fabric or NeoForge server environment.
-2. **[[Download](https://modrinth.com/mod/world-of-silence)]** our mod .jar.
+2. Download our mod from **[[Modrinth](https://modrinth.com/mod/world-of-silence)]** or **[[Curseforge](https://www.curseforge.com/minecraft/mc-mods/world-of-silence)]**.jar.
 3. Drop the file into the server's root mods/ directory.
 4. Restart the server.
 

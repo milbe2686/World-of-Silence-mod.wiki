@@ -20,6 +20,6 @@ The **Silence Wood Set** is a new Wood Set with a new Crafting Table.
 
 world_of_silence:
 
-* **Max Stack Size:** 64(Boot, Chest Boot:1)
+* **Max Stack Size:** 64(Boot/Chest Boot:1, Sign/hanging sign:16)
 
 [[⬅️ Back to Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)]

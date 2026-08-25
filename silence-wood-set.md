@@ -16,9 +16,10 @@ The **Silence Wood Set** is a new Wood Set with a new Crafting Table.
 
 ### ⚙️ Technical Info
 
-* **Item ID:**
-
-world_of_silence:silence_door
+<details>
+  <summary>Item ID:</summary>
+  <br>
+  world_of_silence:silence_door
 world_of_silence:silence_trapdoor
 world_of_silence:silence_sign
 world_of_silence:silence_hanging_sign
@@ -33,6 +34,7 @@ world_of_silence:silence_wood_log
 world_of_silence:silence_planks
 world_of_silence:stripped_silence_wood
 world_of_silence:stripped_silence_wood_log
+</details>
 
 * **Max Stack Size:** 64(Boot/Chest Boot:1, Sign/hanging sign:16)
 

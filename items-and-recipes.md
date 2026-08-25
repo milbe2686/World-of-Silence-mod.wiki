@@ -20,7 +20,7 @@ Functional blocks that can be placed in the world for automation, storage, or de
 
 * **[[Silence Wood Set](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence-wood-set)]** – A complete new Wood Set inclusive a Crafting Table.
 
-* **[[Echo Wood Set](https://github.com/milbe2686/World-of-Silence-mod/wiki/echo-wood-set)]** – A complete new Wood Set inclusive a Crafting Table.
+* **[[Sculk Wood Set](https://github.com/milbe2686/World-of-Silence-mod/wiki/sculk-wood-set)]** – A complete new Wood Set inclusive a Crafting Table.
 
 * **[[Sculk Stone Set](https://github.com/milbe2686/World-of-Silence-mod/wiki/sculk-stone-set)]** - A new Stone Set.
 

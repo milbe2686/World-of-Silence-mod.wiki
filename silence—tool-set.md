@@ -9,6 +9,7 @@ The **Silence Tool Set** is a new Tool Set which can be created by upgrading Net
 ### ⚒️ Crafting
 
 
+
 ### 💡 Mechanics
 
 * **Silence Sword:** +1 Block Range

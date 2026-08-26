@@ -2,7 +2,7 @@
 
 ### Sculk Stone Set
 
-The **Sculk Stone Set** is a new Wood Set with a new Crafting Table.
+The **Sculk Stone Set** is a new Stone Set.
 
 ### 🔍 Where to Find
 
@@ -12,7 +12,7 @@ The **Sculk Stone Set** is a new Wood Set with a new Crafting Table.
 
 ### 💡 Mechanics
 
-* **Sculk Wood Set:** Work like normal Stone
+* **Sculk Stone Set:** Work like normal Stone
 
 ### ⚙️ Technical Info
 

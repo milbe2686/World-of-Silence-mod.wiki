@@ -24,7 +24,7 @@ The **Silence Material** is a new Material. It is better then Netherite.
 * **Upgrade:** You can Upgrade Netherite
 * **Silence scraps:** The drop from the new ore. More **[[Info here](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes/sculk-ores)]**
 * **Elytra:** The new Chestplate can be Upgraded with another new Template and a Elytra
-* **Smithing Templates: The new Templates can be found in all new structures.
+* **Smithing Templates:** The new Templates can be found in all new structures.
 
 ### ⚙️ Technical Info
 

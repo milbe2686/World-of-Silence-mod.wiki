@@ -6,7 +6,7 @@ The **Gloom Sculk** is a new Type of Sculk.
 
 ### 🔍 Where to Find
 
-### 🌍 Biome
+### 🌍 Biomes
 
 * You can find it as a surface block of some Biomes: Gloom Sculk Valley
 

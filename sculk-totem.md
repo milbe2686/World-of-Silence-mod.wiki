@@ -1,22 +1,19 @@
-[[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] /[[📦 Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)] / **Sculk Ores** 
+[[🏠 Home](https://github.com/milbe2686/World-of-Silence-mod/wiki/Home)] /[[📦 Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)] / **Sculk Totem** 
 
-### Sculk Ores
+### Sculk Totem
 
-The **Sculk Ores** are ores, that that can be found in the new Dimension.
+The **Sculk Totem** is a Totem, that works permanent, but it has a long Cooldown.
 
 ### 🔍 Where to Find
 
-### 🌍 Biomes
+### ⚒️ Crafting
 
-* Most Ores can be found in every Biom on every high, but silence Ore and Ancient Debris only generate under y=0.
 
-### 🏛️ Loot Chests
-
-* Silence Scraps can be found in all new structures.
 
 ### 💡 Mechanics
 
-* **Silence Ore:** work like Ancient Debris,
+* **Use:** To use it You have to put it in Main Hand or Off Hand before You die. If You Play on neoforge und installed Curios API You See a new totem Slot.
+* **Cooldown:** The Sculk Totem does Not dissapear, but it is on Cooldown. You can wait intim the Cooldown ends, but it take very long. If You die the Cooldown is resetet.
 
 ### ⚙️ Technical Info
 

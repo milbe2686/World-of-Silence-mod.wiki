@@ -8,34 +8,25 @@ The **Sculk Stone Set** is a new Wood Set with a new Crafting Table.
 
 ### ⚒️ Crafting
 
-
+* Like normal Stone
 
 ### 💡 Mechanics
 
-* **Sculk Wood Set:** Work like every Wood Set
+* **Sculk Wood Set:** Work like normal Stone
 
 ### ⚙️ Technical Info
 
 <details>
   <summary>Item ID:</summary>
   <br>
-  world_of_silence:sculk_door
-world_of_silence:sculk_trapdoor
-world_of_silence:sculk_sign
-world_of_silence:sculk_hanging_sign
-world_of_silence:sculk_fence
-world_of_silence:sculk_fence_gate
-world_of_silence:sculk_slab
-world_of_silence:sculk_crafting_table
-world_of_silence:sculk_pressure_plate
-world_of_silence:sculk_stairs
-world_of_silence:sculk_wood
-world_of_silence:sculk_wood_log
-world_of_silence:sculk_planks
-world_of_silence:stripped_sculk_wood
-world_of_silence:stripped_sculk_wood_log
+  world_of_silence:sculk_stone
+world_of_silence:cobbeld_sculk_stone
+world_of_silence:sculk_stone_brick
+world_of_silence:sculk_stone_brick_stairs
+world_of_silence:sculk_stone_brick_slab
+world_of_silence:sculk_stone_brick_wall
 </details>
 
-* **Max Stack Size:** 64(Boot/Chest Boot:1, Sign/hanging sign:16)
+* **Max Stack Size:** 64
 
 [[⬅️ Back to Items Overview](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes)]

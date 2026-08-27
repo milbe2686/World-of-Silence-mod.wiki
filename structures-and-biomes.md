@@ -9,6 +9,7 @@ Welcome to the central Structure and Biome catalog! Here is a complete list of a
 A List of all new Structures. 
 
 * **[[Silence Castle Big](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence—castle-big)]** – A new Surface Structure
+* **[[Silwnce Castle Small](https://github.com/milbe2686/world-of-silence-mod/wiki-silence-castle-small)]** - A new surface Structure
 
 ### 🌍Biomes
 

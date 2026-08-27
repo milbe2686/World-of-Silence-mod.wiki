@@ -6,8 +6,6 @@
 
 ### 🔍 Where to Find
 
-### ⚒️ Crafting
-
 
 
 ### 💡 Mechanics

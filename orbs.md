@@ -6,6 +6,14 @@
 
 ### 🔍 Where to Find
 
+### 🏛️ Loot Chests
+
+* **Silence Castle Big** ➔ tressure chest
+* **Echo Palace** ➔ tressure chest
+
+### ⚔️ Mob Drops
+
+* **Mega Warden** ➔ **100% chance** (Drops exactly 1 Orb)
 
 
 ### 💡 Mechanics

@@ -11,6 +11,7 @@ A List of all new Structures.
 * **[[Silence Castle Big](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence—castle-big)]** – A new Surface Structure
 * **[[Silence Castle Small](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence-castle-small)]** - A new surface Structure
 * **[[Echo Palace](https://github.com/milbe2686/World-of-Silence-mod/wiki/echo-palace)]** - A new underground structure
+* **[[Waypoint](https://github.com/milbe2686/World-of-Silence-mod/wiki/waypoint)]** - A new surface Structure with a map to an Echo Palace.
 
 ### 🌍Biomes
 

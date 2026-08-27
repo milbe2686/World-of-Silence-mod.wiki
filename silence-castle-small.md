@@ -12,7 +12,7 @@ The **Silence Castle Small** Structure is a new surface Structure. It has many R
 
 You should visit this Structure if you are looking for these Items: 
 
-* **Chests** ➔ smithing Templates, silence material, OP Golden Apple, enchantet Netherite Armor and Tools, but with a lower probability
+* **Chests** ➔ smithing Templates, silence material, OP Golden Apple, enchantet Netherite Armor and Tools, but with a lower probability that in the big one.
 
 ### 👾 Custom Mobs
 

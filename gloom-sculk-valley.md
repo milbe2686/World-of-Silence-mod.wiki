@@ -11,8 +11,8 @@ The **Gloom Sculk Valley** Biome is a new surface Biome. It has new plants and i
 
 You should visit this biome if you are looking for these exclusive materials: 
 
-* **Gloom Sculk Plant** ➔ A new unique blue plant. 
-* **Gloom Sculk Sensor** ➔ This is the ownly Biome, where the Sculk Sensor generates.
+* **Gloom Sculk Plant** ➔ A new unique red plant. 
+* **Gloom Sculk Sensor** ➔ This is the ownly Biome, where the Gloom Sculk Sensor generates.
 
 ### 👾 Custom Mobs
 

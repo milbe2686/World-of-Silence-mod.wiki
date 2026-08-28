@@ -19,3 +19,5 @@ A list of all new Biomes.
 
 * **[[Sculk Wastes](https://github.com/milbe2686/World-of-Silence-mod/wiki/sculk—wastes)]** – A new Surface Biome
 * **[[Gloom Sculk Valley](https://github.com/milbe2686/World-of-Silence-mod/wiki/gloom-sculk-valley)]** - A new Surface Biome
+* **[[Sculk Forest](https://github.com/milbe2686/World-of-Silence-mod/wiki/sculk-forest)]** - A new Surface Biome
+* **[[Silence Forest](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence-forest)]** - A new Surface Biome

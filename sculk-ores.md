@@ -17,6 +17,7 @@ The **Sculk Ores** are ores, that that can be found in the new Dimension.
 ### 💡 Mechanics
 
 * **Silence Ore:** work like Ancient Debris, but drobs scrabs insted of the Ore.
+* **Magnesite Ore:** work like normal Iron, but drobs ingots insted of the raw ore.
 * **Sculk Diamond Ore/lapislazuli Ore:** work like the normal ones.
 
 ### ⚙️ Technical Info

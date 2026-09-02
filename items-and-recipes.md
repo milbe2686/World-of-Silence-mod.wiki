@@ -9,6 +9,7 @@ Welcome to the central item catalog! Here is a complete list of all items, block
 Utility items designed to help you interact with the world and automate tasks. 
 
 * **[[Silence Tool Set](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence—tool-set)]** – New Sword, Axe, Pickaxe, Shovel, and Hoe.
+* **[[Magnesite Tool Set](https://github.com/milbe2686/World-of-Silence-mod/wiki/magnesite—tool-set)]** – New Sword, Axe, Pickaxe, Shovel, and Hoe.
 
 * **[[Warden Staff](https://github.com/milbe2686/World-of-Silence-mod/wiki/warden-staff)]** – A Staff thats create a Sonic Boom.
 
@@ -30,7 +31,9 @@ Functional blocks that can be placed in the world for automation, storage, or de
 
 Crafting components, ingots, and items dropped by mobs or found while mining. 
 
-* **[[Silence Material](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence-material)]** – This material can be used Upgrade Netherite.
+* **[[Silence Material](https://github.com/milbe2686/World-of-Silence-mod/wiki/silence-material)]** – This material can be used to Upgrade Netherite.
+
+* **[[Magnesite Material](https://github.com/milbe2686/World-of-Silence-mod/wiki/magnesite-material)]** – This material is as good as iron.
 
 * **[[Sculk Ores](https://github.com/milbe2686/World-of-Silence-mod/wiki/sculk-ores)]** - Overworld Ores in a new Sculk design.
 

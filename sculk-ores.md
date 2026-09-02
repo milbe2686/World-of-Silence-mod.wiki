@@ -26,6 +26,7 @@ The **Sculk Ores** are ores, that that can be found in the new Dimension.
   <summary>Item ID:</summary>
   <br>
   world_of_silence:silence_ore
+world_of_silence:magnesite_ore
 world_of_silence:sculk_diamond_or
 world_of_silence:sculk_lapis_ore
 </details>

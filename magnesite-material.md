@@ -12,7 +12,7 @@ The **Magnesite Material** is a new Material. It is as good as Iron.
 
 ### 💡 Mechanics
 
-* **Magnesite Ingot:** The drop from the new ore. More **[[Info here](https://github.com/milbe2686/World-of-Silence-mod/wiki/items-and-recipes/sculk-ores)]**
+* **Magnesite Ingot:** The drop from the new ore. More **[[Info here](https://github.com/milbe2686/World-of-Silence-mod/wiki/sculk-ores)]**
 
 ### ⚙️ Technical Info
 
